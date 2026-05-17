@@ -1,1 +1,1 @@
-Welcome to the MSYS wiki!
+#**어빌리티 세팅 방법**
